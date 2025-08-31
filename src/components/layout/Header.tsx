@@ -70,7 +70,7 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-14 items-center">
         <Link href="/" className="mr-6 flex items-center space-x-2">
-          <Image src="/idx/Aegis.jpg" alt="AEGIS Logo" width={80} height={40} />
+          <Image src="/idx/Aegis.jpg" alt="AEGIS Logo" width={100} height={50} className="max-h-10 w-auto" />
         </Link>
         <nav className="hidden items-center space-x-6 md:flex">
           {navLinks.map((link) => (
@@ -90,7 +90,7 @@ export function Header() {
                 <div className="flex h-full flex-col">
                   <div className="flex items-center justify-between border-b pb-4">
                      <Link href="/" className="flex items-center space-x-2" onClick={() => setMobileMenuOpen(false)}>
-                        <Image src="/idx/Aegis.jpg" alt="AEGIS Logo" width={80} height={40} />
+                        <Image src="/idx/Aegis.jpg" alt="AEGIS Logo" width={100} height={50} className="max-h-10 w-auto" />
                     </Link>
                     <Button variant="ghost" size="icon" onClick={() => setMobileMenuOpen(false)}>
                         <X className="h-6 w-6" />
