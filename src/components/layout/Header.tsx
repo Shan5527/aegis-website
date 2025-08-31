@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Menu, Shield, X } from 'lucide-react';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
@@ -20,13 +20,27 @@ const navLinks = [
 export function Header() {
   const pathname = usePathname();
   const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [isClient, setIsClient] = useState(false);
+
+  useEffect(() => {
+    setIsClient(true);
+  }, []);
+
+  const isLinkActive = (href: string) => {
+    if (!isClient) return false;
+    const currentPath = window.location.pathname + window.location.hash;
+    if (href.startsWith('/#')) {
+        return pathname === '/' && window.location.hash === href.substring(1);
+    }
+    return pathname === href;
+  }
 
   const NavLink = ({ href, label }: { href: string; label: string }) => (
     <Link
       href={href}
       className={cn(
         'text-sm font-medium transition-colors hover:text-primary',
-        (pathname === href || (href.startsWith('/#') && pathname === '/')) ? 'text-primary' : 'text-foreground/60'
+        isLinkActive(href) ? 'text-primary' : 'text-foreground/60'
       )}
       onClick={() => setMobileMenuOpen(false)}
     >
@@ -74,7 +88,7 @@ export function Header() {
                         href={link.href}
                         className={cn(
                           'text-lg font-medium transition-colors hover:text-primary',
-                          (pathname === link.href || (link.href.startsWith('/#') && pathname === '/')) ? 'text-primary' : 'text-foreground'
+                          isLinkActive(link.href) ? 'text-primary' : 'text-foreground'
                         )}
                         onClick={() => setMobileMenuOpen(false)}
                       >
