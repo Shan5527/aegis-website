@@ -2,8 +2,9 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Menu, Shield, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { useState, useEffect } from 'react';
+import Image from 'next/image';
 
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
@@ -28,10 +29,15 @@ export function Header() {
 
   const isLinkActive = (href: string) => {
     if (!isClient) return false;
-    const currentPath = window.location.pathname + window.location.hash;
+    // For homepage link, only check pathname
+    if (href === '/') {
+        return pathname === '/';
+    }
+    // For hash links, check pathname and hash
     if (href.startsWith('/#')) {
         return pathname === '/' && window.location.hash === href.substring(1);
     }
+    // For other links, just check the pathname
     return pathname === href;
   }
 
@@ -52,8 +58,7 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-14 items-center">
         <Link href="/" className="mr-6 flex items-center space-x-2">
-          <Shield className="h-6 w-6 text-primary" />
-          <span className="font-bold">AEGIS</span>
+          <Image src="/logo.png" alt="AEGIS Logo" width={80} height={40} />
         </Link>
         <nav className="hidden items-center space-x-6 md:flex">
           {navLinks.map((link) => (
@@ -73,8 +78,7 @@ export function Header() {
                 <div className="flex h-full flex-col">
                   <div className="flex items-center justify-between border-b pb-4">
                      <Link href="/" className="flex items-center space-x-2" onClick={() => setMobileMenuOpen(false)}>
-                      <Shield className="h-6 w-6 text-primary" />
-                      <span className="font-bold">AEGIS</span>
+                        <Image src="/logo.png" alt="AEGIS Logo" width={80} height={40} />
                     </Link>
                     <Button variant="ghost" size="icon" onClick={() => setMobileMenuOpen(false)}>
                         <X className="h-6 w-6" />

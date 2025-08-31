@@ -1,5 +1,6 @@
 import Link from 'next/link';
-import { Instagram, Mail, Phone, Shield } from 'lucide-react';
+import { Instagram, Mail, Phone } from 'lucide-react';
+import Image from 'next/image';
 
 export function Footer() {
   return (
@@ -8,8 +9,7 @@ export function Footer() {
         <div className="grid gap-8 md:grid-cols-3">
           <div className="space-y-4">
             <Link href="/" className="flex items-center space-x-2">
-              <Shield className="h-8 w-8 text-primary" />
-              <span className="text-xl font-bold">AEGIS</span>
+              <Image src="/logo.png" alt="AEGIS Logo" width={100} height={50} />
             </Link>
             <p className="text-sm text-muted-foreground">
               Empowering the next generation of tech leaders.
@@ -49,9 +49,4 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t pt-6 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} AEGIS Ed-tech. All rights reserved.</p>
-        </div>
-      </div>
-    </footer>
-  );
-}
+          <p>&copy; {new Date().
