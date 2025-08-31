@@ -12,7 +12,7 @@ import { courses } from '@/lib/courses';
 
 const navLinks = [
   { href: '/', label: 'Home' },
-  { href: '/courses', label: 'Courses' },
+  { href: '/#courses', label: 'Courses' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
 ];
@@ -26,7 +26,7 @@ export function Header() {
       href={href}
       className={cn(
         'text-sm font-medium transition-colors hover:text-primary',
-        pathname === href ? 'text-primary' : 'text-foreground/60'
+        (pathname === href || (href.startsWith('/#') && pathname === '/')) ? 'text-primary' : 'text-foreground/60'
       )}
       onClick={() => setMobileMenuOpen(false)}
     >
@@ -74,7 +74,7 @@ export function Header() {
                         href={link.href}
                         className={cn(
                           'text-lg font-medium transition-colors hover:text-primary',
-                          pathname === link.href ? 'text-primary' : 'text-foreground'
+                          (pathname === link.href || (link.href.startsWith('/#') && pathname === '/')) ? 'text-primary' : 'text-foreground'
                         )}
                         onClick={() => setMobileMenuOpen(false)}
                       >

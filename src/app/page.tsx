@@ -61,7 +61,7 @@ export default function Home() {
             <h1 className="font-headline text-4xl font-extrabold tracking-tight md:text-6xl lg:text-7xl">
               Unlock Your Future with AEGIS Ed-tech
             </h1>
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-primary-foreground/90 md:text-xl">
+            <p className="mx-auto mt-4 max-w-2xl text-lg text-neutral-200 md:text-xl">
               Master in-demand tech skills with expert-led courses.
             </p>
             <Button asChild size="lg" className="mt-8 bg-primary text-primary-foreground hover:bg-primary/90">
