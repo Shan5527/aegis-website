@@ -29,8 +29,8 @@ export function Footer() {
             <ul className="space-y-2">
               <li className="flex items-center gap-2">
                 <Mail className="h-4 w-4 text-muted-foreground" />
-                <a href="mailto:contact@aegisedtech.com" className="text-sm text-muted-foreground hover:text-primary">
-                  contact@aegisedtech.com
+                <a href="mailto:aegisgroups5@gmail.com" className="text-sm text-muted-foreground hover:text-primary">
+                  aegisgroups5@gmail.com
                 </a>
               </li>
               <li className="flex items-center gap-2">
@@ -41,8 +41,8 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2">
                 <Instagram className="h-4 w-4 text-muted-foreground" />
-                <a href="https://instagram.com/aegisedtech" target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-primary">
-                  @aegisedtech
+                <a href="https://instagram.com/_aegis_team" target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-primary">
+                  @_aegis_team
                 </a>
               </li>
             </ul>

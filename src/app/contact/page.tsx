@@ -7,8 +7,8 @@ const contactMethods = [
   {
     icon: Mail,
     title: 'Email Us',
-    value: 'contact@aegisedtech.com',
-    href: 'mailto:contact@aegisedtech.com',
+    value: 'aegisgroups5@gmail.com',
+    href: 'mailto:aegisgroups5@gmail.com',
     cta: 'Send an Email',
   },
   {
@@ -21,8 +21,8 @@ const contactMethods = [
   {
     icon: Instagram,
     title: 'Follow Us',
-    value: '@aegisedtech',
-    href: 'https://instagram.com/aegisedtech',
+    value: '@_aegis_team',
+    href: 'https://instagram.com/_aegis_team',
     cta: 'Visit Profile',
   },
 ];
