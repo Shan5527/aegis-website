@@ -8,7 +8,7 @@ import { useState, useEffect } from 'react';
 import Image from 'next/image';
 
 import { Button } from '@/components/ui/button';
-import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetDescription, SheetTrigger } from '@/components/ui/sheet';
 import { cn } from '@/lib/utils';
 import { courses } from '@/lib/courses';
 
@@ -70,8 +70,8 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-14 items-center">
-        <Link href="/" className="mr-6 flex items-center space-x-2 px-2">
-          <Image src="/idx/Aegis.jpg" alt="AEGIS Logo" width={100} height={50} className="h-12 w-auto object-contain" />
+        <Link href="/" className="mr-6 flex items-center space-x-2 p-2">
+          <Image src="/idx/Aegis.jpg" alt="AEGIS Logo" width={100} height={48} className="h-12 w-auto object-contain" />
         </Link>
         <nav className="hidden items-center space-x-6 md:flex">
           {navLinks.map((link) => (
@@ -88,17 +88,15 @@ export function Header() {
                 </Button>
               </SheetTrigger>
               <SheetContent side="right" className="w-[300px] sm:w-[400px]">
+                <SheetHeader className="p-4 flex-row items-center justify-between border-b">
+                   <Link href="/" className="flex items-center space-x-2" onClick={() => setMobileMenuOpen(false)}>
+                      <Image src="/idx/Aegis.jpg" alt="AEGIS Logo" width={100} height={40} className="max-h-10 w-auto" />
+                  </Link>
+                  <SheetTitle className="sr-only">Menu</SheetTitle>
+                  <SheetDescription className="sr-only">Main navigation menu</SheetDescription>
+                </SheetHeader>
                 <div className="flex h-full flex-col">
-                  <div className="flex items-center justify-between border-b pb-4">
-                     <Link href="/" className="flex items-center space-x-2" onClick={() => setMobileMenuOpen(false)}>
-                        <Image src="/idx/Aegis.jpg" alt="AEGIS Logo" width={100} height={50} className="max-h-10 w-auto" />
-                    </Link>
-                    <Button variant="ghost" size="icon" onClick={() => setMobileMenuOpen(false)}>
-                        <X className="h-6 w-6" />
-                         <span className="sr-only">Close menu</span>
-                    </Button>
-                  </div>
-                  <nav className="mt-8 flex flex-col space-y-6">
+                  <nav className="mt-8 flex flex-col space-y-6 px-4">
                     {navLinks.map((link) => (
                       <Link
                         key={link.href}
