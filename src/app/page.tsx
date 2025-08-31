@@ -107,7 +107,7 @@ export default function Home() {
                             width={600}
                             height={400}
                             className="h-48 w-full object-cover"
-                            data-ai-hint="technology abstract"
+                            data-ai-hint={course.slug.replace(/-/g, ' ')}
                           />
                         </CardHeader>
                         <CardContent className="flex-grow p-6">

@@ -94,7 +94,7 @@ export default function CoursePage({ params }: { params: { slug: string } }) {
                     width={600}
                     height={400}
                     className="h-64 w-full object-cover"
-                    data-ai-hint="technology education"
+                    data-ai-hint={course.slug.replace(/-/g, ' ')}
                 />
                 <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center p-6 text-center text-white">
                     <h3 className="text-2xl font-bold">Ready to Start?</h3>

@@ -1,3 +1,4 @@
+
 export type Course = {
   slug: string;
   title: string;
@@ -42,7 +43,7 @@ export const courses: Course[] = [
       'Understand and use fundamental data types and structures.',
       'Apply object-oriented principles to solve problems.',
     ],
-    image: 'https://picsum.photos/600/400?random=1',
+    image: 'https://picsum.photos/seed/python/600/400',
   },
   {
     slug: 'data-structures-algorithms',
@@ -86,7 +87,7 @@ export const courses: Course[] = [
       'Implement various data structures from scratch.',
       'Solve complex problems using common algorithmic techniques.',
     ],
-    image: 'https://picsum.photos/600/400?random=2',
+    image: 'https://picsum.photos/seed/algorithm/600/400',
   },
   {
     slug: 'web-development',
@@ -126,7 +127,7 @@ export const courses: Course[] = [
       'Create responsive layouts that look great on any device.',
       'Add dynamic, interactive elements to your web pages.',
     ],
-    image: 'https://picsum.photos/600/400?random=3',
+    image: 'https://picsum.photos/seed/web/600/400',
   },
   {
     slug: 'cloud-computing-aws',
@@ -162,7 +163,7 @@ export const courses: Course[] = [
       'Navigate and use the AWS Management Console.',
       'Deploy a basic web application on AWS.',
     ],
-    image: 'https://picsum.photos/600/400?random=4',
+    image: 'https://picsum.photos/seed/cloud/600/400',
   },
   {
     slug: 'advanced-cybersecurity',
@@ -190,7 +191,7 @@ export const courses: Course[] = [
       'Perform a basic penetration test on a network.',
       'Understand and apply security best practices to protect digital assets.',
     ],
-    image: 'https://picsum.photos/600/400?random=5',
+    image: 'https://picsum.photos/seed/cybersecurity/600/400',
   },
 ];
 
