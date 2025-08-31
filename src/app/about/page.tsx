@@ -3,21 +3,6 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Card, CardContent, CardFooter } from '@/components/ui/card';
 import { Quote, Target, Users } from 'lucide-react';
 
-const founders = [
-  {
-    name: 'Jane Doe',
-    role: 'CEO',
-    bio: 'A visionary leader with a passion for educational equity. Jane has over 15 years of experience in the tech industry and is dedicated to closing the global skills gap.',
-    avatar: 'https://i.pravatar.cc/150?u=jane',
-  },
-  {
-    name: 'John Smith',
-    role: 'CTO',
-    bio: 'A lifelong coder and architect of our curriculum. John’s expertise in software engineering ensures our courses are built on a foundation of industry best practices.',
-    avatar: 'https://i.pravatar.cc/150?u=john',
-  },
-];
-
 const testimonials = [
     {
       name: 'Alex R.',
@@ -77,37 +62,6 @@ export default function AboutPage() {
                 the modern job market.
               </p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="bg-secondary py-16 md:py-24">
-        <div className="container px-4">
-          <div className="text-center">
-             <div className="inline-block rounded-lg bg-primary/10 px-3 py-1 text-sm font-medium text-primary">
-                <Users className="mr-2 inline-block h-4 w-4" />
-                Our Team
-            </div>
-            <h2 className="mt-4 font-headline text-3xl font-bold tracking-tight md:text-4xl">
-              Meet the Founders
-            </h2>
-          </div>
-          <div className="mx-auto mt-12 grid max-w-4xl gap-8 md:grid-cols-2">
-            {founders.map((founder) => (
-              <Card key={founder.name} className="text-center">
-                <CardContent className="p-6">
-                  <Avatar className="mx-auto h-24 w-24">
-                    <AvatarImage src={founder.avatar} alt={founder.name} />
-                    <AvatarFallback>{founder.name.charAt(0)}</AvatarFallback>
-                  </Avatar>
-                  <h3 className="mt-4 text-xl font-bold">{founder.name}</h3>
-                  <p className="text-sm font-medium text-primary">
-                    {founder.role}
-                  </p>
-                  <p className="mt-2 text-muted-foreground">{founder.bio}</p>
-                </CardContent>
-              </Card>
-            ))}
           </div>
         </div>
       </section>
