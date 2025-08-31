@@ -9,7 +9,7 @@ export function Footer() {
         <div className="grid gap-8 md:grid-cols-3">
           <div className="space-y-4">
             <Link href="/" className="flex items-center space-x-2">
-              <Image src="/logo.png" alt="AEGIS Logo" width={100} height={50} />
+              <Image src="/Aegis.png" alt="AEGIS Logo" width={100} height={50} />
             </Link>
             <p className="text-sm text-muted-foreground">
               Empowering the next generation of tech leaders.
