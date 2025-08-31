@@ -35,10 +35,11 @@ export function Header() {
     }
     // For hash links, check pathname and hash
     if (href.startsWith('/#')) {
-        return pathname === '/' && window.location.hash === href.substring(1);
+        const hash = href.substring(1);
+        return pathname === '/' && window.location.hash === hash;
     }
     // For other links, just check the pathname
-    return pathname === href;
+    return pathname.startsWith(href);
   }
 
   const NavLink = ({ href, label }: { href: string; label: string }) => (
