@@ -48,12 +48,12 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative h-[60vh] min-h-[500px] w-full">
         <Image
-          src="https://picsum.photos/1920/1080"
-          alt="Students learning in a modern classroom"
-          data-ai-hint="education technology"
+          src="/idx/bg.gif"
+          alt="Animated technology background"
           fill
           className="object-cover"
           priority
+          unoptimized={true}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
         <div className="relative z-10 flex h-full flex-col items-center justify-center text-center text-white">
