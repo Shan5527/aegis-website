@@ -1,22 +1,5 @@
 import Image from 'next/image';
-import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
-import { Card, CardContent, CardFooter } from '@/components/ui/card';
-import { Quote, Target, Users } from 'lucide-react';
-
-const testimonials = [
-    {
-      name: 'Alex R.',
-      quote:
-        'AEGIS transformed my career path. The Python course was incredibly hands-on, and I landed my dream job just a few months after graduating.',
-      avatar: 'https://i.pravatar.cc/150?u=alex',
-    },
-    {
-      name: 'Maya S.',
-      quote:
-        "The Cloud Computing course was a game-changer. The instructor's expertise was unmatched, and the practical labs made complex topics easy to understand.",
-      avatar: 'https://i.pravatar.cc/150?u=maya',
-    },
-];
+import { Target } from 'lucide-react';
 
 export default function AboutPage() {
   return (
@@ -62,35 +45,6 @@ export default function AboutPage() {
                 the modern job market.
               </p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="py-16 md:py-24">
-         <div className="container px-4">
-          <h2 className="text-center font-headline text-3xl font-bold tracking-tight md:text-4xl">
-            What Our Students Say
-          </h2>
-          <div className="mx-auto mt-12 grid max-w-5xl gap-8 md:grid-cols-1 lg:grid-cols-2">
-            {testimonials.map((testimonial, index) => (
-              <Card key={index} className="flex flex-col">
-                <CardContent className="flex-grow p-6">
-                  <Quote className="h-8 w-8 text-primary" />
-                  <p className="mt-4 text-lg italic text-foreground">
-                    "{testimonial.quote}"
-                  </p>
-                </CardContent>
-                <CardFooter className="flex items-center gap-4 p-6 bg-secondary">
-                  <Avatar>
-                    <AvatarImage src={testimonial.avatar} />
-                    <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
-                  </Avatar>
-                  <div>
-                    <p className="font-semibold">{testimonial.name}</p>
-                  </div>
-                </CardFooter>
-              </Card>
-            ))}
           </div>
         </div>
       </section>
